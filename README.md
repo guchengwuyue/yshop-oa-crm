@@ -153,28 +153,17 @@ YSHOP意象AI-CRM，面向销售团队的 AI CRM：打通企业微信，多租�
    npm run dev
    ```
 
----
-
-## 手机端截图
-
-| | |
-|:---:|:---:|
-| ![输入图片说明](assets/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260924174740_683_52.png) | ![输入图片说明](assets/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260924174738_681_52.png) |
-| ![输入图片说明](assets/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260924174739_682_52.png) | ![输入图片说明](assets/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260924174736_679_52.png) |
-| ![输入图片说明](assets/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260924174737_680_52.png) | ![输入图片说明](assets/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260924174742_685_52.png) |
-
----
 
 ## 后台截图
 
 | |
 |:---:|
 | ![输入图片说明](assets/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260918215834_656_52.png) |
-|![输入图片说明](assets/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260918215923_657_52.png) |
-|![输入图片说明](assets/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260918215952_658_52.png) |
-| ![输入图片说明](assets/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260918220023_659_52.png) |
-| ![输入图片说明](assets/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260918220136_660_52.png) |
-| ![输入图片说明](assets/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260918220224_661_52.png) |
+| ![登录页面](assets/screenshot-login.png) |
+| ![工作汇报](assets/screenshot-work-report.png) |
+| ![CRM小助手](assets/screenshot-crm-assistant.png) |
+| ![客户管理](assets/screenshot-customer.png) |
+| ![合同审批](assets/screenshot-contract-approval.png) |
 
 ---
 
