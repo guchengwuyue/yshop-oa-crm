@@ -156,14 +156,26 @@ YSHOP意象AI-CRM，面向销售团队的 AI CRM：打通企业微信，多租�
 
 ## 后台截图
 
+### CRM系统效果图
+
 | |
 |:---:|
-| ![输入图片说明](assets/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260918215834_656_52.png) |
-| ![登录页面](assets/screenshot-login.png) |
-| ![工作汇报](assets/screenshot-work-report.png) |
+| ![CRM工作台](assets/screenshot-crm-workbench.png) |
+| ![我的日程](assets/screenshot-crm-schedule.png) |
 | ![CRM小助手](assets/screenshot-crm-assistant.png) |
 | ![客户管理](assets/screenshot-customer.png) |
 | ![合同审批](assets/screenshot-contract-approval.png) |
+
+### OA系统效果图
+
+| |
+|:---:|
+| ![OA工作台](assets/screenshot-oa-workbench.png) |
+| ![我的申请](assets/screenshot-oa-application.png) |
+| ![AI小助手](assets/screenshot-oa-assistant.png) |
+| ![员工档案](assets/screenshot-oa-employee.png) |
+| ![入职审批](assets/screenshot-oa-onboarding.png) |
+| ![个人空间](assets/screenshot-oa-cloud.png) |
 
 ---
 
